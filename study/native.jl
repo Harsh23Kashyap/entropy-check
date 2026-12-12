@@ -71,9 +71,10 @@ function json(x)
 end
 if abspath(PROGRAM_FILE)==@__FILE__
     output=length(ARGS)>0 ? ARGS[1] : joinpath(ROOT,"results","first-native.json");@assert !ispath(output)
+    journal=output*".jsonl";@assert !ispath(journal)
     rows=[]
     for line in readlines(joinpath(ROOT,"data","settings.tsv"))
-        id,name,p,weights=split(line,'\t');push!(rows,evaluate_setting(id,name,p=="1",parse.(Float64,split(weights,','))));println(id," complete");flush(stdout)
+        id,name,p,weights=split(line,'\t');result=evaluate_setting(id,name,p=="1",parse.(Float64,split(weights,',')));push!(rows,result);open(journal,"a") do io;write(io,json(result)*"\n");end;println(id," complete");flush(stdout)
     end
     open(output,"w") do io;write(io,json(Dict("julia_version"=>string(VERSION),"rows"=>rows,"adapter"=>"Unmodified estimator arithmetic; deterministic one-outcome sampler replay, exact probability weighting"))*"\n");end
 end
