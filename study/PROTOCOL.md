@@ -34,6 +34,6 @@ After first native outputs are sealed, compute deterministic exact-expectation r
 
 ## Integrity and application
 
-Freeze source, adapters, settings, primary runner and preflight before the first grid run. Refuse first-output overwrite; seal before aggregate analysis. Retain setup/control failures and document corrections. Independently verify probabilities, gradients, summary classifications and all reference trajectories from saved outputs. Fresh native execution should compare all numerical bodies within stated tolerance, keeping first results intact. Source/math changes require an explicit amendment; no result-driven tuning.
+Freeze source, adapters, settings, primary runner and preflight before the first grid run. Refuse first-output overwrite; seal before aggregate analysis. Retain setup/control failures and document corrections. Independently verify probabilities, gradients, summary classifications and all reference trajectories from saved outputs. Fresh native execution should compare all numerical bodies at rel tolerance1e-10 and abs tolerance1e-12, keeping first results intact. Source/math changes require an explicit amendment; no result-driven tuning.
 
 The application will display a source-bound gradient audit with all-valid controls, validity/entropy tradeoffs and clearly labeled small-model calculations. It will distinguish numerical consistency from bug-finding benefit. No full paper reproduction, real PR/workload gain, upstream report or email is authorized by this study.
