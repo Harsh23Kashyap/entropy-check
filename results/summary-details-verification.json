@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "case_fields": 78,
+  "aggregate_blocks": 9,
+  "source": "Independent explicit26-shape enumeration and finite differences; all vectors, errors, signs and per-model aggregates checked"
+}

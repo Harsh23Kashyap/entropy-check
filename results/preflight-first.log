@@ -1,0 +1,467 @@
+Precompiling Alea...
+    219.8 ms  ✓ LaTeXStrings
+    374.3 ms  ✓ FunctionWrappers
+    175.9 ms  ✓ IteratorInterfaceExtensions
+    211.9 ms  ✓ StatsAPI
+    188.8 ms  ✓ Future
+    206.1 ms  ✓ Contour
+    450.8 ms  ✓ OffsetArrays
+    197.7 ms  ✓ OpenLibm_jll
+    217.0 ms  ✓ Measures
+   1121.9 ms  ✓ ExproniconLite
+    223.8 ms  ✓ InverseFunctions
+    230.2 ms  ✓ CompilerSupportLibraries_jll
+    171.1 ms  ✓ DataValueInterfaces
+    269.5 ms  ✓ DocStringExtensions
+    290.0 ms  ✓ AbstractTrees
+    249.1 ms  ✓ IntervalSets
+    221.2 ms  ✓ SpecializedDeepcopy
+    572.9 ms  ✓ ChainRulesCore
+    241.0 ms  ✓ Adapt
+    207.4 ms  ✓ ExprTools
+    348.1 ms  ✓ ExpressionExplorer
+    179.6 ms  ✓ CommonEq
+    178.0 ms  ✓ UnPack
+    198.9 ms  ✓ IntegerMathUtils
+    486.4 ms  ✓ Format
+    297.9 ms  ✓ Serialization
+    281.1 ms  ✓ Statistics
+    192.3 ms  ✓ Unicode
+    242.7 ms  ✓ SuiteSparse_jll
+    466.4 ms  ✓ IrrationalConstants
+    225.7 ms  ✓ Mmap
+    184.8 ms  ✓ PtrArrays
+    182.7 ms  ✓ ReadOnlyArrays
+    195.5 ms  ✓ DataAPI
+    505.2 ms  ✓ Crayons
+    202.3 ms  ✓ IOCapture
+    399.8 ms  ✓ Combinatorics
+    238.4 ms  ✓ ChunkCodecCore
+    281.2 ms  ✓ VersionParsing
+    229.5 ms  ✓ DirectedAcyclicGraphs
+    219.3 ms  ✓ CompositeTypes
+   3368.6 ms  ✓ StyledStrings
+    239.7 ms  ✓ Requires
+    300.8 ms  ✓ OrderedCollections
+    197.2 ms  ✓ EnumX
+    186.6 ms  ✓ WeakCacheSets
+    180.9 ms  ✓ Reexport
+    208.8 ms  ✓ HashArrayMappedTries
+    238.5 ms  ✓ Inflate
+    225.3 ms  ✓ ConstructionBase
+   1230.4 ms  ✓ Profile
+    182.8 ms  ✓ FastClosures
+    214.8 ms  ✓ StaticArraysCore
+    200.3 ms  ✓ Bijections
+    242.6 ms  ✓ FastRationals
+    217.0 ms  ✓ TensorCore
+    196.4 ms  ✓ CEnum
+    553.4 ms  ✓ FillArrays
+    264.9 ms  ✓ Unzip
+    888.8 ms  ✓ MacroTools
+    201.0 ms  ✓ Zlib_jll
+    186.2 ms  ✓ CompositionsBase
+    203.7 ms  ✓ PCRE2_jll
+    176.3 ms  ✓ TaskLocalValues
+    218.6 ms  ✓ AbstractPlutoDingetjes
+    350.1 ms  ✓ EnzymeCore
+    528.1 ms  ✓ InteractiveUtils
+    632.8 ms  ✓ TableTraits
+    604.6 ms  ✓ NaNMath
+   1252.1 ms  ✓ Jieko
+    852.7 ms  ✓ ReadOnlyDicts
+    639.1 ms  ✓ IntervalSets → IntervalSetsRandomExt
+    857.0 ms  ✓ GPUArraysCore
+    285.2 ms  ✓ ArrayInterface
+   1794.2 ms  ✓ SpecializedDeepcopy → SpecializedDeepcopyFunctionWrappersExt
+    592.9 ms  ✓ OffsetArrays → OffsetArraysAdaptExt
+    921.9 ms  ✓ Primes
+   1448.3 ms  ✓ Distributed
+    202.7 ms  ✓ IntervalSets → IntervalSetsStatisticsExt
+   1352.3 ms  ✓ FixedPointNumbers
+    329.7 ms  ✓ BFloat16s
+    225.7 ms  ✓ Scratch
+    273.2 ms  ✓ LoggingExtras
+    218.3 ms  ✓ Showoff
+    636.8 ms  ✓ StructUtils
+    286.2 ms  ✓ Compat
+    580.1 ms  ✓ InverseFunctions → InverseFunctionsDatesExt
+    321.6 ms  ✓ Preferences
+    668.3 ms  ✓ LogExpFunctions
+    621.7 ms  ✓ DelimitedFiles
+    736.6 ms  ✓ AliasTables
+    667.6 ms  ✓ Missings
+   1398.8 ms  ✓ DataStructures
+    920.2 ms  ✓ Parameters
+    207.1 ms  ✓ ScopedValues
+    814.8 ms  ✓ ConstructionBase → ConstructionBaseIntervalSetsExt
+    198.2 ms  ✓ ConstructionBase → ConstructionBaseLinearAlgebraExt
+    826.5 ms  ✓ DiffResults
+    816.4 ms  ✓ FillArrays → FillArraysStatisticsExt
+    776.6 ms  ✓ CommonSubexpressions
+   9216.3 ms  ✓ SparseArrays
+    743.5 ms  ✓ ReactantCore
+    465.3 ms  ✓ LazyArtifacts
+   1055.7 ms  ✓ ChunkCodecLibZlib
+    945.3 ms  ✓ CompositionsBase → CompositionsBaseInverseFunctionsExt
+   1855.4 ms  ✓ FileIO
+    327.5 ms  ✓ EnzymeCore → AdaptExt
+    987.7 ms  ✓ EnzymeCore → EnzymeCoreChainRulesCoreExt
+   1635.2 ms  ✓ Test
+    780.4 ms  ✓ IRTools
+    325.9 ms  ✓ SimpleTraits
+   1399.0 ms  ✓ Tables
+   4021.1 ms  ✓ Moshi
+    632.4 ms  ✓ ArrayInterface → ArrayInterfaceChainRulesCoreExt
+    685.5 ms  ✓ ArrayInterface → ArrayInterfaceGPUArraysCoreExt
+    196.7 ms  ✓ ArrayInterface → ArrayInterfaceStaticArraysCoreExt
+    208.5 ms  ✓ ArrayInterface → ArrayInterfaceFillArraysExt
+   1061.5 ms  ✓ ColorTypes
+    586.3 ms  ✓ RelocatableFolders
+    602.2 ms  ✓ StructUtils → StructUtilsStaticArraysCoreExt
+    616.9 ms  ✓ Compat → CompatLinearAlgebraExt
+    650.5 ms  ✓ JLLWrappers
+    222.1 ms  ✓ PrecompileTools
+    256.2 ms  ✓ LazyJLLWrappers
+    240.0 ms  ✓ TruncatedStacktraces
+    842.9 ms  ✓ Gamma
+    561.6 ms  ✓ LogExpFunctions → LogExpFunctionsChainRulesCoreExt
+    212.7 ms  ✓ LogExpFunctions → LogExpFunctionsInverseFunctionsExt
+    853.4 ms  ✓ Sobol
+    760.4 ms  ✓ SortingAlgorithms
+    466.9 ms  ✓ QuadGK
+    870.4 ms  ✓ Setfield
+   1132.4 ms  ✓ AMD
+    304.4 ms  ✓ SpecializedDeepcopy → SpecializedDeepcopySparseArraysExt
+    302.0 ms  ✓ ChainRulesCore → ChainRulesCoreSparseArraysExt
+    287.5 ms  ✓ Adapt → AdaptSparseArraysExt
+    273.9 ms  ✓ SuiteSparse
+    302.4 ms  ✓ Statistics → SparseArraysExt
+  23579.1 ms  ✓ REPL
+    319.6 ms  ✓ FillArrays → FillArraysSparseArraysExt
+    282.6 ms  ✓ ArrayInterface → ArrayInterfaceSparseArraysExt
+   3506.5 ms  ✓ Krylov
+    650.1 ms  ✓ InverseFunctions → InverseFunctionsTestExt
+   1716.0 ms  ✓ Accessors
+    594.7 ms  ✓ StructUtils → StructUtilsTablesExt
+    728.3 ms  ✓ MLCore
+   2109.9 ms  ✓ MutableArithmetics
+    692.2 ms  ✓ ColorTypes → StyledStringsExt
+   1267.1 ms  ✓ ColorVectorSpace
+    675.1 ms  ✓ OpenSSL_jll
+    238.2 ms  ✓ Xorg_libICE_jll
+    260.0 ms  ✓ Libffi_jll
+   2271.9 ms  ✓ Colors
+    240.2 ms  ✓ Libuuid_jll
+    258.7 ms  ✓ LLVMOpenMP_jll
+    257.5 ms  ✓ fzf_jll
+    321.6 ms  ✓ JpegTurbo_jll
+    913.7 ms  ✓ IntelOpenMP_jll
+    258.6 ms  ✓ Ogg_jll
+    244.6 ms  ✓ mtdev_jll
+    268.5 ms  ✓ x265_jll
+    268.1 ms  ✓ x264_jll
+    269.2 ms  ✓ FriBidi_jll
+    262.6 ms  ✓ Graphite2_jll
+    239.4 ms  ✓ EpollShim_jll
+    258.8 ms  ✓ CUDD_jll
+    447.4 ms  ✓ Ghostscript_jll
+    240.7 ms  ✓ Xorg_libpciaccess_jll
+    238.3 ms  ✓ Xorg_libXau_jll
+    263.0 ms  ✓ libpng_jll
+    235.2 ms  ✓ Xorg_libXdmcp_jll
+    273.4 ms  ✓ libaom_jll
+    297.6 ms  ✓ LLVMExtra_jll
+    264.6 ms  ✓ Expat_jll
+    273.1 ms  ✓ Zstd_jll
+    241.3 ms  ✓ Dbus_jll
+    262.7 ms  ✓ Opus_jll
+    238.1 ms  ✓ eudev_jll
+    236.5 ms  ✓ Libmount_jll
+    260.8 ms  ✓ Rmath_jll
+    268.7 ms  ✓ libfdk_aac_jll
+    290.7 ms  ✓ XZ_jll
+    238.4 ms  ✓ libevdev_jll
+    525.1 ms  ✓ oneTBB_jll
+   1242.2 ms  ✓ OpenSpecFun_jll
+    450.7 ms  ✓ ADTypes
+   1705.3 ms  ✓ ConcreteStructs
+    263.3 ms  ✓ SciMLPublic
+   1056.8 ms  ✓ FindFirstFunctions
+   1631.1 ms  ✓ StringManipulation
+    571.8 ms  ✓ RecipesBase
+   2902.0 ms  ✓ StaticArrays
+    245.6 ms  ✓ CommonSolve
+   2928.0 ms  ✓ SparseColumnPivotedQR
+   9345.4 ms  ✓ PureKLU
+    274.8 ms  ✓ CommonWorldInvalidations
+    308.3 ms  ✓ TermInterface
+    362.0 ms  ✓ MuladdMacro
+    373.2 ms  ✓ FastPower
+    462.6 ms  ✓ BinaryHeaps
+   6380.2 ms  ✓ LHLFactorization
+   1152.1 ms  ✓ RuntimeGeneratedFunctions
+    548.0 ms  ✓ MaybeInplace
+    317.2 ms  ✓ SciMLStructures
+    468.6 ms  ✓ FastBroadcast
+    742.8 ms  ✓ SciMLLogging
+    368.4 ms  ✓ PoissonRandom
+   1292.3 ms  ✓ Libiconv_jll
+    972.1 ms  ✓ mpg123_jll
+    930.0 ms  ✓ Bzip2_jll
+   7052.3 ms  ✓ Parsers
+    920.3 ms  ✓ LERC_jll
+    360.4 ms  ✓ FiniteDiff
+   1069.9 ms  ✓ HypergeometricFunctions
+    789.0 ms  ✓ PDMats
+   1268.1 ms  ✓ UnicodeFun
+   3611.7 ms  ✓ StatsBase
+    459.3 ms  ✓ CodeTracking
+   2817.1 ms  ✓ Pkg → REPLExt
+    391.4 ms  ✓ Accessors → IntervalSetsExt
+    684.4 ms  ✓ Accessors → TestExt
+    250.2 ms  ✓ Accessors → LinearAlgebraExt
+    240.2 ms  ✓ Xorg_libSM_jll
+   1211.2 ms  ✓ StarAlgebras
+   1462.9 ms  ✓ Pixman_jll
+    757.9 ms  ✓ JLFzf
+   3049.6 ms  ✓ ColorSchemes
+   1270.7 ms  ✓ libvorbis_jll
+   3118.2 ms  ✓ CUDD
+    241.3 ms  ✓ libdrm_jll
+    241.8 ms  ✓ Xorg_libxcb_jll
+   3930.9 ms  ✓ Latexify
+    238.5 ms  ✓ Wayland_jll
+    244.7 ms  ✓ Xorg_xtrans_jll
+   1324.2 ms  ✓ ChunkCodecLibZstd
+   1436.2 ms  ✓ Rmath
+    238.7 ms  ✓ libinput_jll
+    496.5 ms  ✓ MKL_jll
+   7109.8 ms  ✓ LLVM
+    670.6 ms  ✓ ADTypes → ADTypesChainRulesCoreExt
+   2361.7 ms  ✓ SpecialFunctions
+    223.8 ms  ✓ ADTypes → ADTypesEnzymeCoreExt
+    224.4 ms  ✓ ADTypes → ADTypesConstructionBaseExt
+    603.8 ms  ✓ DifferentiationInterface
+    829.8 ms  ✓ FunctionWrappersWrappers
+    937.6 ms  ✓ PreallocationTools
+    654.9 ms  ✓ FindFirstFunctions → FindFirstFunctionsEnzymeCoreExt
+    798.7 ms  ✓ IntervalSets → IntervalSetsRecipesBaseExt
+    921.3 ms  ✓ StaticArrays → StaticArraysStatisticsExt
+    390.0 ms  ✓ StaticArrays → StaticArraysChainRulesCoreExt
+    575.9 ms  ✓ ArnoldiMethod
+    342.3 ms  ✓ Adapt → AdaptStaticArraysExt
+   1067.4 ms  ✓ FunctionMaps
+    350.5 ms  ✓ ConstructionBase → ConstructionBaseStaticArraysExt
+    369.5 ms  ✓ FillArrays → FillArraysStaticArraysExt
+    386.2 ms  ✓ Accessors → StaticArraysExt
+   1224.0 ms  ✓ SparseColumnPivotedQR → SparseColumnPivotedQRAMDExt
+   1773.2 ms  ✓ LHLFactorization → LHLFactorizationSparseExt
+    763.9 ms  ✓ MaybeInplace → MaybeInplaceSparseArraysExt
+    719.1 ms  ✓ GettextRuntime_jll
+  10853.5 ms  ✓ PrettyTables
+   1354.7 ms  ✓ LAME_jll
+    906.1 ms  ✓ FreeType2_jll
+   3848.7 ms  ✓ Libtiff_jll
+    758.2 ms  ✓ FiniteDiff → FiniteDiffSparseArraysExt
+    335.6 ms  ✓ FiniteDiff → FiniteDiffStaticArraysExt
+   5546.5 ms  ✓ JSON
+    692.3 ms  ✓ FillArrays → FillArraysPDMatsExt
+    810.1 ms  ✓ PDMats → StatsBaseExt
+   2322.0 ms  ✓ Jive
+   2211.2 ms  ✓ SciMLOperators
+   1662.5 ms  ✓ Roots
+   1535.8 ms  ✓ SymbolicIndexingInterface
+   1433.4 ms  ✓ MultivariatePolynomials
+    238.9 ms  ✓ Xorg_xcb_util_jll
+    797.0 ms  ✓ Latexify → SparseArraysExt
+    238.3 ms  ✓ Xorg_libX11_jll
+   4330.9 ms  ✓ PlotUtils
+   1362.8 ms  ✓ UnsafeAtomics
+    705.9 ms  ✓ LLVM → BFloat16sExt
+   1089.1 ms  ✓ SpecialFunctions → SpecialFunctionsChainRulesCoreExt
+    354.8 ms  ✓ DiffRules
+    340.2 ms  ✓ ColorVectorSpace → SpecialFunctionsExt
+   1882.1 ms  ✓ SymPyCore
+   1524.4 ms  ✓ StatsFuns
+    622.0 ms  ✓ DifferentiationInterface → DifferentiationInterfaceGPUArraysCoreExt
+    310.6 ms  ✓ DifferentiationInterface → DifferentiationInterfaceFiniteDiffExt
+    361.4 ms  ✓ DifferentiationInterface → DifferentiationInterfaceStaticArraysExt
+    253.4 ms  ✓ DifferentiationInterface → DifferentiationInterfaceChainRulesCoreExt
+    328.8 ms  ✓ DifferentiationInterface → DifferentiationInterfaceSparseArraysExt
+  11668.6 ms  ✓ JLD2
+    803.2 ms  ✓ RespecializeParams
+    522.5 ms  ✓ SpecializedDeepcopy → SpecializedDeepcopyPreallocationToolsExt
+    661.9 ms  ✓ PreallocationTools → PreallocationToolsEnzymeCoreExt
+   2012.2 ms  ✓ DomainSets
+   3962.0 ms  ✓ Graphs
+   4347.0 ms  ✓ Glib_jll
+   6549.7 ms  ✓ ArrayLayouts
+   3131.2 ms  ✓ TimerOutputs
+    770.3 ms  ✓ JSON → JSONSerializationExt
+   4357.1 ms  ✓ Fontconfig_jll
+   1192.8 ms  ✓ Conda
+    245.2 ms  ✓ Jive → TestExt
+    974.0 ms  ✓ SciMLOperators → SciMLOperatorsSparseArraysExt
+    642.5 ms  ✓ Roots → RootsChainRulesCoreExt
+   2977.8 ms  ✓ BenchmarkTools
+    933.2 ms  ✓ SymbolicIndexingInterface → SymbolicIndexingInterfacePrettyTablesExt
+   1188.9 ms  ✓ DynamicPolynomials
+    514.4 ms  ✓ MultivariatePolynomials → LatexifyExt
+   2359.2 ms  ✓ RecursiveArrayTools
+    239.2 ms  ✓ Xorg_xcb_util_keysyms_jll
+    735.3 ms  ✓ MultivariatePolynomials → MultivariatePolynomialsChainRulesCoreExt
+    245.8 ms  ✓ Xorg_xcb_util_renderutil_jll
+    249.6 ms  ✓ Xorg_xcb_util_image_jll
+    249.7 ms  ✓ Xorg_xcb_util_wm_jll
+    245.8 ms  ✓ Xorg_libXrender_jll
+    247.5 ms  ✓ Xorg_libXext_jll
+    247.5 ms  ✓ Xorg_libXfixes_jll
+    244.6 ms  ✓ Xorg_libxkbfile_jll
+   1602.2 ms  ✓ PlotThemes
+    831.7 ms  ✓ Atomix
+   2461.9 ms  ✓ RecipesPipeline
+   1127.8 ms  ✓ StatsFuns → ChainRulesCoreExt
+    279.8 ms  ✓ StatsFuns → InverseFunctionsExt
+   1165.5 ms  ✓ JLD2 → UnPackExt
+   3058.5 ms  ✓ ForwardDiff
+    765.7 ms  ✓ DomainSets → DomainSetsRandomExt
+    446.2 ms  ✓ DomainSets → DomainSetsRecipesBaseExt
+   2451.0 ms  ✓ BipartiteGraphs
+    712.7 ms  ✓ ArrayLayouts → ArrayLayoutsSparseArraysExt
+   1144.2 ms  ✓ BlockArrays
+   6539.3 ms  ✓ BandedMatrices
+   5014.8 ms  ✓ PyCall
+   1139.9 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsTablesExt
+    299.6 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsStatisticsExt
+    866.6 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsFastBroadcastExt
+    395.0 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsSparseArraysExt
+    239.7 ms  ✓ Xorg_xcb_util_cursor_jll
+    241.1 ms  ✓ Xorg_libXinerama_jll
+    239.0 ms  ✓ Xorg_libXrandr_jll
+    243.5 ms  ✓ Libglvnd_jll
+   8725.2 ms  ✓ Cairo_jll
+    248.5 ms  ✓ Xorg_libXcursor_jll
+    241.6 ms  ✓ Xorg_libXi_jll
+    240.6 ms  ✓ libva_jll
+    240.0 ms  ✓ Xorg_xkbcomp_jll
+   2211.9 ms  ✓ KernelAbstractions
+   4960.8 ms  ✓ Distributions
+    850.3 ms  ✓ ForwardDiff → ForwardDiffStaticArraysExt
+    285.4 ms  ✓ ArrayInterface → ArrayInterfaceForwardDiffExt
+    430.4 ms  ✓ PureKLU → PureKLUForwardDiffExt
+    672.9 ms  ✓ FastPower → FastPowerForwardDiffExt
+    430.6 ms  ✓ DifferentiationInterface → DifferentiationInterfaceForwardDiffExt
+    509.1 ms  ✓ PreallocationTools → PreallocationToolsForwardDiffExt
+    321.2 ms  ✓ Roots → RootsForwardDiffExt
+    368.1 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsForwardDiffExt
+    986.0 ms  ✓ BipartiteGraphs → BipartiteGraphsSparseArraysExt
+    979.3 ms  ✓ BlockArrays → BlockArraysAdaptExt
+    730.2 ms  ✓ BlockArrays → BlockArraysSparseArraysExt
+   1426.3 ms  ✓ BandedMatrices → BandedMatricesSparseArraysExt
+    752.1 ms  ✓ ArrayInterface → ArrayInterfaceBandedMatricesExt
+    754.2 ms  ✓ FiniteDiff → FiniteDiffBandedMatricesExt
+    839.7 ms  ✓ BlockArrays → BlockArraysBandedMatricesExt
+   2415.9 ms  ✓ SymPy
+  38699.6 ms  ✓ SymbolicUtils
+   5612.8 ms  ✓ SciMLBase
+   3831.2 ms  ✓ HarfBuzz_jll
+   1195.3 ms  ✓ Xorg_xkeyboard_config_jll
+    538.5 ms  ✓ KernelAbstractions → LinearAlgebraExt
+    967.4 ms  ✓ KernelAbstractions → SparseArraysExt
+    480.6 ms  ✓ KernelAbstractions → EnzymeExt
+    529.8 ms  ✓ RecursiveArrayTools → RecursiveArrayToolsKernelAbstractionsExt
+    948.6 ms  ✓ Distributions → DistributionsChainRulesCoreExt
+   1115.4 ms  ✓ Distributions → DistributionsTestExt
+   2286.0 ms  ✓ Roots → RootsSymPyExt
+   4404.2 ms  ✓ DataInterpolations
+   2269.0 ms  ✓ SymbolicUtils → SymbolicUtilsDistributionsExt
+   1093.6 ms  ✓ SymbolicUtils → SymbolicUtilsChainRulesCoreExt
+   1125.1 ms  ✓ SymPyCore → SymPyCoreSymbolicUtilsExt
+    961.6 ms  ✓ SciMLBase → SciMLBaseDifferentiationInterfaceExt
+    646.1 ms  ✓ SciMLBase → SciMLBaseForwardDiffExt
+    823.7 ms  ✓ SciMLBase → SciMLBaseDistributionsExt
+    625.8 ms  ✓ SciMLBase → SciMLBaseStaticArraysExt
+    770.3 ms  ✓ SciMLBase → SciMLBasePyCallExt
+    590.4 ms  ✓ SciMLBase → SciMLBaseChainRulesCoreExt
+   7175.2 ms  ✓ SymbolicLimits
+    962.2 ms  ✓ SciMLBase → SciMLBaseReactantCoreExt
+   5694.9 ms  ✓ libass_jll
+    397.0 ms  ✓ Pango_jll
+    235.7 ms  ✓ xkbcommon_jll
+   8452.2 ms  ✓ NNlib
+   1360.5 ms  ✓ DataInterpolations → DataInterpolationsChainRulesCoreExt
+   2088.3 ms  ✓ SciMLJacobianOperators
+  20652.5 ms  ✓ LinearSolve
+  14040.9 ms  ✓ FFMPEG_jll
+    259.4 ms  ✓ Vulkan_Loader_jll
+    236.3 ms  ✓ libdecor_jll
+   1070.4 ms  ✓ NNlib → NNlibSpecialFunctionsExt
+    691.5 ms  ✓ NNlib → NNlibEnzymeCoreExt
+    602.8 ms  ✓ NNlib → NNlibForwardDiffExt
+   4919.4 ms  ✓ MLUtils
+   3477.2 ms  ✓ LineSearch
+  30140.1 ms  ✓ Symbolics
+   2163.4 ms  ✓ LinearSolve → LinearSolveKernelAbstractionsExt
+    910.4 ms  ✓ LinearSolve → LinearSolveChainRulesCoreExt
+    975.8 ms  ✓ LinearSolve → LinearSolveEnzymeExt
+   7239.2 ms  ✓ NonlinearSolveBase
+   1055.6 ms  ✓ LinearSolve → LinearSolveArnoldiMethodExt
+   1546.6 ms  ✓ LinearSolve → LinearSolveBandedMatricesExt
+   1227.9 ms  ✓ LinearSolve → LinearSolveForwardDiffExt
+   2522.8 ms  ✓ FFMPEG
+    262.2 ms  ✓ GLFW_jll
+   2783.1 ms  ✓ Qt6Base_jll
+   1850.6 ms  ✓ Symbolics → SymbolicsForwardDiffExt
+   2761.0 ms  ✓ Symbolics → SymbolicsSymPyExt
+   1436.0 ms  ✓ Symbolics → SymbolicsStaticArraysExt
+   2173.6 ms  ✓ Symbolics → SymbolicsHypergeometricFunctionsExt
+   1730.9 ms  ✓ Symbolics → SymbolicsDistributionsExt
+   1510.1 ms  ✓ Symbolics → SymbolicsLatexifyExt
+   1478.8 ms  ✓ DifferentiationInterface → DifferentiationInterfaceSymbolicsExt
+   1987.6 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseForwardDiffExt
+   2542.2 ms  ✓ DataInterpolations → DataInterpolationsSymbolicsExt
+    620.7 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseChainRulesCoreExt
+    714.6 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseSparseArraysExt
+    736.3 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseLineSearchExt
+   1145.0 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseBandedMatricesExt
+    953.9 ms  ✓ NonlinearSolveBase → NonlinearSolveBaseLinearSolveExt
+   1008.4 ms  ✓ BracketingNonlinearSolve
+    633.7 ms  ✓ SCCNonlinearSolve
+   1653.3 ms  ✓ Qt6ShaderTools_jll
+   2210.5 ms  ✓ Qt6Svg_jll
+   1086.1 ms  ✓ GR_jll
+    827.2 ms  ✓ BracketingNonlinearSolve → BracketingNonlinearSolveForwardDiffExt
+   2491.0 ms  ✓ DiffEqBase
+    954.3 ms  ✓ SCCNonlinearSolve → SCCNonlinearSolveChainRulesCoreExt
+   4087.8 ms  ✓ Qt6Declarative_jll
+   1145.2 ms  ✓ BracketingNonlinearSolve → BracketingNonlinearSolveChainRulesCoreExt
+   3265.5 ms  ✓ SimpleNonlinearSolve
+   1040.4 ms  ✓ DiffEqBase → DiffEqBaseChainRulesCoreExt
+   1868.9 ms  ✓ DiffEqBase → DiffEqBaseForwardDiffExt
+    739.4 ms  ✓ DiffEqBase → DiffEqBaseSparseArraysExt
+   1651.9 ms  ✓ DiffEqCallbacks
+   2399.8 ms  ✓ OrdinaryDiffEqCore
+    248.8 ms  ✓ Qt6Wayland_jll
+   1286.0 ms  ✓ SimpleNonlinearSolve → SimpleNonlinearSolveChainRulesCoreExt
+  24659.1 ms  ✓ NonlinearSolveFirstOrder
+   1496.3 ms  ✓ OrdinaryDiffEqCore → OrdinaryDiffEqCoreSparseArraysExt
+   2427.8 ms  ✓ GR
+   6264.9 ms  ✓ JumpProcesses
+   2460.0 ms  ✓ ImplicitDiscreteSolve
+   9837.9 ms  ✓ CurveFit
+   1635.0 ms  ✓ JumpProcesses → JumpProcessesForwardDiffExt
+   1936.1 ms  ✓ JumpProcesses → JumpProcessesKernelAbstractionsExt
+   1295.1 ms  ✓ JumpProcesses → JumpProcessesOrdinaryDiffEqCoreExt
+   3756.9 ms  ✓ DataInterpolations → DataInterpolationsCurveFitExt
+  32642.6 ms  ✓ Plots
+   2891.1 ms  ✓ Plots → FileIOExt
+  54174.5 ms  ✓ ModelingToolkitBase
+   6156.9 ms  ✓ ModelingToolkitBase → MTKChainRulesCoreExt
+   6283.1 ms  ✓ ModelingToolkitBase → MTKLatexifyExt
+  23228.8 ms  ✓ DataDrivenDiffEq
+   6973.0 ms  ✓ DataDrivenSparse
+  18571.4 ms  ✓ SymbolicNumericIntegration
+  12626.4 ms  ✓ Alea
+  464 dependencies successfully precompiled in 475 seconds. 21 already precompiled.
+Native distribution and AD preflight passed

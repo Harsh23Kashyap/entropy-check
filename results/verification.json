@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "settings": 78,
+  "outcome_gradient_records": 300,
+  "tree_shapes_independently_enumerated": 26,
+  "reference_trajectory_states": 10818,
+  "method": "Independent explicit tree enumeration and finite differences; no analyzer or dual-number reference imports"
+}

@@ -1,0 +1,11 @@
+{
+  "native_execution": "78 deterministic source-component settings, all outcomes probability-weighted",
+  "reference_trajectories": "18 Python exact-expectation reference paths, not native stochastic training",
+  "negative_control": "Two-bit source and corrected reference paths reach essentially the same partial entropy; no universal optimization improvement claim",
+  "not_run": [
+    "Etna bug-finding benchmark",
+    "Monte Carlo variance or runtime study",
+    "upstream full sampler pipeline",
+    "maintainer validation or issue submission"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "results/fresh-native.json": "72234d5dce26518e528af9b366c8f6bbc62b357641bbb9dfd6e44415d68c367a",
+  "results/fresh-native.json.jsonl": "75bf545012546c06f0b6a7f69f54761e0b85089a23c636eda8494b7978bc4bf5",
+  "results/fresh-native.log": "ac01123d2ebfbbfd05afe79ef170672a24aa02fc3274b9216ab581bf47d8c852",
+  "results/fresh-verification.json": "fc2d9645ce33843160d1c5884d6b8cda7b0d0896251d0ca6d98c1af78c8273b1",
+  "results/interpretation-boundary.json": "a27de4ed40fdde3734ae402264fe9416bf7581aa481d27330440357f0fa9b917",
+  "results/preflight-first.log": "685eadb9ff8fb886f2f23626168c71a9ea8a8f782ee9581c4af9f65d731a0356",
+  "results/summary-details-verification.json": "340f0f22c248fa6522412b350e79bc671a6c636d8baf9f9e279a1127040ed14d",
+  "results/verification.json": "0219c15f8125d52ac375776c84915857f49275d2fb1f1d2b21d22aeedf4c51ec"
+}

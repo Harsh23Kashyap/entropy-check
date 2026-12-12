@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "settings": 78,
+  "numeric_fields_compared": 3390,
+  "max_abs_difference": 0.0,
+  "exact_bytes": true,
+  "scope": "Fresh native source-component execution, all numerical bodies compared, no first-output replacement",
+  "tolerance": {
+    "relative": 1e-10,
+    "absolute": 1e-12
+  }
+}

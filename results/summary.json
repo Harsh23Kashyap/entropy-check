@@ -1,0 +1,2995 @@
+{
+  "scope": "Fixed designed grid of enumerable source-component models; no bug-finding performance claim",
+  "all": {
+    "settings": 78,
+    "source_pass": 40,
+    "corrected_pass": 78,
+    "source_opposite_direction": 5,
+    "corrected_opposite_direction": 0,
+    "source_max_abs_error": 0.2500000000117786,
+    "corrected_max_abs_error": 1.7796800144687097e-10,
+    "missing_term_identity_pass": 78
+  },
+  "all_valid": {
+    "settings": 39,
+    "source_pass": 39,
+    "corrected_pass": 39,
+    "source_opposite_direction": 0,
+    "corrected_opposite_direction": 0,
+    "source_max_abs_error": 1.7796797369129536e-10,
+    "corrected_max_abs_error": 1.7796800144687097e-10,
+    "missing_term_identity_pass": 39
+  },
+  "partial_valid": {
+    "settings": 39,
+    "source_pass": 1,
+    "corrected_pass": 39,
+    "source_opposite_direction": 5,
+    "corrected_opposite_direction": 0,
+    "source_max_abs_error": 0.2500000000117786,
+    "corrected_max_abs_error": 1.174517150204224e-10,
+    "missing_term_identity_pass": 39
+  },
+  "by_model": {
+    "coin": {
+      "all_valid": {
+        "settings": 3,
+        "source_pass": 3,
+        "corrected_pass": 3,
+        "source_opposite_direction": 0,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 7.628167542073072e-11,
+        "corrected_max_abs_error": 7.628167542073072e-11,
+        "missing_term_identity_pass": 3
+      },
+      "partial_valid": {
+        "settings": 3,
+        "source_pass": 0,
+        "corrected_pass": 3,
+        "source_opposite_direction": 2,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 0.2500000000117786,
+        "corrected_max_abs_error": 3.0204561074498315e-11,
+        "missing_term_identity_pass": 3
+      }
+    },
+    "bits": {
+      "all_valid": {
+        "settings": 9,
+        "source_pass": 9,
+        "corrected_pass": 9,
+        "source_opposite_direction": 0,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 1.3179285440756416e-10,
+        "corrected_max_abs_error": 1.3179282665198855e-10,
+        "missing_term_identity_pass": 9
+      },
+      "partial_valid": {
+        "settings": 9,
+        "source_pass": 1,
+        "corrected_pass": 9,
+        "source_opposite_direction": 0,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 0.15000000000685682,
+        "corrected_max_abs_error": 6.732830959421676e-11,
+        "missing_term_identity_pass": 9
+      }
+    },
+    "tree-depth": {
+      "all_valid": {
+        "settings": 27,
+        "source_pass": 27,
+        "corrected_pass": 27,
+        "source_opposite_direction": 0,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 1.7796797369129536e-10,
+        "corrected_max_abs_error": 1.7796800144687097e-10,
+        "missing_term_identity_pass": 27
+      },
+      "partial_valid": {
+        "settings": 27,
+        "source_pass": 0,
+        "corrected_pass": 27,
+        "source_opposite_direction": 3,
+        "corrected_opposite_direction": 0,
+        "source_max_abs_error": 0.24000000002811628,
+        "corrected_max_abs_error": 1.174517150204224e-10,
+        "missing_term_identity_pass": 27
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "coin-00-all",
+      "model": "coin",
+      "partial": false,
+      "probabilities": [
+        0.2
+      ],
+      "negative_spec_entropy": -0.5004024235381879,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.2218070977999531
+      ],
+      "source_gradient": [
+        -0.22180709777918256
+      ],
+      "corrected_gradient": [
+        -0.22180709777918256
+      ],
+      "valid_mass_gradient": [
+        0.0
+      ],
+      "source_max_abs_error": 2.077055194504851e-11,
+      "corrected_max_abs_error": 2.077055194504851e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "coin-00-partial",
+      "model": "coin",
+      "partial": true,
+      "probabilities": [
+        0.2
+      ],
+      "negative_spec_entropy": -0.3218875824868201,
+      "valid_mass": 0.2,
+      "finite_gradient": [
+        -0.09751006596614431
+      ],
+      "source_gradient": [
+        -0.25751006598945614
+      ],
+      "corrected_gradient": [
+        -0.09751006598945611
+      ],
+      "valid_mass_gradient": [
+        0.16000000000000003
+      ],
+      "source_max_abs_error": 0.16000000002331183,
+      "corrected_max_abs_error": 2.3311796937264262e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "coin-01-all",
+      "model": "coin",
+      "partial": false,
+      "probabilities": [
+        0.5
+      ],
+      "negative_spec_entropy": -0.6931471805599453,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.0
+      ],
+      "source_gradient": [
+        0.0
+      ],
+      "corrected_gradient": [
+        0.0
+      ],
+      "valid_mass_gradient": [
+        0.0
+      ],
+      "source_max_abs_error": 0.0,
+      "corrected_max_abs_error": 0.0,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "coin-01-partial",
+      "model": "coin",
+      "partial": true,
+      "probabilities": [
+        0.5
+      ],
+      "negative_spec_entropy": -0.34657359027997264,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        0.07671320487179223
+      ],
+      "source_gradient": [
+        -0.17328679513998632
+      ],
+      "corrected_gradient": [
+        0.07671320486001368
+      ],
+      "valid_mass_gradient": [
+        0.25
+      ],
+      "source_max_abs_error": 0.2500000000117786,
+      "corrected_max_abs_error": 1.1778550357277595e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": true,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "coin-02-all",
+      "model": "coin",
+      "partial": false,
+      "probabilities": [
+        0.8
+      ],
+      "negative_spec_entropy": -0.5004024235381879,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.22180709785546426
+      ],
+      "source_gradient": [
+        0.2218070977791826
+      ],
+      "corrected_gradient": [
+        0.2218070977791826
+      ],
+      "valid_mass_gradient": [
+        0.0
+      ],
+      "source_max_abs_error": 7.628167542073072e-11,
+      "corrected_max_abs_error": 7.628167542073072e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "coin-02-partial",
+      "model": "coin",
+      "partial": true,
+      "probabilities": [
+        0.8
+      ],
+      "negative_spec_entropy": -0.17851484105136778,
+      "valid_mass": 0.8,
+      "finite_gradient": [
+        0.12429703181993101
+      ],
+      "source_gradient": [
+        -0.03570296821027356
+      ],
+      "corrected_gradient": [
+        0.12429703178972645
+      ],
+      "valid_mass_gradient": [
+        0.16
+      ],
+      "source_max_abs_error": 0.16000000003020456,
+      "corrected_max_abs_error": 3.0204561074498315e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": true,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-00-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -1.0008048470763757,
+      "valid_mass": 1.0000000000000002,
+      "finite_gradient": [
+        -0.2218070977999531,
+        -0.2218070977999531
+      ],
+      "source_gradient": [
+        -0.22180709777918253,
+        -0.22180709777918253
+      ],
+      "corrected_gradient": [
+        -0.2218070977791825,
+        -0.2218070977791825
+      ],
+      "valid_mass_gradient": [
+        3.469446951953614e-17,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 2.0770579700624126e-11,
+      "corrected_max_abs_error": 2.077060745619974e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-00-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.5864260683994593,
+      "valid_mass": 0.32000000000000006,
+      "finite_gradient": [
+        -0.07992782052879122,
+        -0.07992782052879122
+      ],
+      "source_gradient": [
+        -0.1759278205198378,
+        -0.17592782051983777
+      ],
+      "corrected_gradient": [
+        -0.07992782051983777,
+        -0.07992782051983773
+      ],
+      "valid_mass_gradient": [
+        0.09600000000000003,
+        0.09600000000000004
+      ],
+      "source_max_abs_error": 0.09599999999104658,
+      "corrected_max_abs_error": 8.95349072660423e-12,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-01-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -1.193549604098133,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.2218070977999531,
+        0.0
+      ],
+      "source_gradient": [
+        -0.2218070977791826,
+        0.0
+      ],
+      "corrected_gradient": [
+        -0.22180709777918256,
+        0.0
+      ],
+      "valid_mass_gradient": [
+        2.7755575615628914e-17,
+        0.0
+      ],
+      "source_max_abs_error": 2.0770524189472894e-11,
+      "corrected_max_abs_error": 2.077055194504851e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-01-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.5967748020490666,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        -0.11090354889997656,
+        0.0818711082262169
+      ],
+      "source_gradient": [
+        -0.1109035488895913,
+        -0.06812889172512872
+      ],
+      "corrected_gradient": [
+        -0.11090354888959128,
+        0.08187110827487128
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        0.15
+      ],
+      "source_max_abs_error": 0.1499999999513456,
+      "corrected_max_abs_error": 4.865437219780944e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-02-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -1.0008048470763757,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.2218070977999531,
+        0.22180709791097541
+      ],
+      "source_gradient": [
+        -0.2218070977791825,
+        0.22180709777918256
+      ],
+      "corrected_gradient": [
+        -0.22180709777918248,
+        0.2218070977791826
+      ],
+      "valid_mass_gradient": [
+        2.7755575615628914e-17,
+        3.469446951953614e-17
+      ],
+      "source_max_abs_error": 1.3179285440756416e-10,
+      "corrected_max_abs_error": 1.3179282665198855e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-02-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.4143787786769164,
+      "valid_mass": 0.6800000000000002,
+      "finite_gradient": [
+        -0.1418792772711619,
+        0.14187927732667305
+      ],
+      "source_gradient": [
+        -0.04587927725934473,
+        0.04587927725934475
+      ],
+      "corrected_gradient": [
+        -0.14187927725934474,
+        0.14187927725934474
+      ],
+      "valid_mass_gradient": [
+        -0.096,
+        0.096
+      ],
+      "source_max_abs_error": 0.0960000000673283,
+      "corrected_max_abs_error": 6.732830959421676e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-03-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -1.1935496040981333,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.0,
+        -0.2218070977999531
+      ],
+      "source_gradient": [
+        1.3877787807814457e-17,
+        -0.2218070977791826
+      ],
+      "corrected_gradient": [
+        3.469446951953614e-17,
+        -0.22180709777918256
+      ],
+      "valid_mass_gradient": [
+        2.0816681711721685e-17,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 2.0770524189472894e-11,
+      "corrected_max_abs_error": 2.077055194504851e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-03-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -0.5967748020490666,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        0.0818711082262169,
+        -0.11090354889997656
+      ],
+      "source_gradient": [
+        -0.06812889172512872,
+        -0.1109035488895913
+      ],
+      "corrected_gradient": [
+        0.08187110827487128,
+        -0.11090354888959128
+      ],
+      "valid_mass_gradient": [
+        0.15,
+        1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 0.1499999999513456,
+      "corrected_max_abs_error": 4.865437219780944e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-04-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -1.3862943611198906,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -1.1102230246251565e-10,
+        0.0
+      ],
+      "source_gradient": [
+        0.0,
+        0.0
+      ],
+      "corrected_gradient": [
+        0.0,
+        0.0
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        0.0
+      ],
+      "source_max_abs_error": 1.1102230246251565e-10,
+      "corrected_max_abs_error": 1.1102230246251565e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-04-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -0.6931471805599453,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        0.0,
+        0.0
+      ],
+      "source_gradient": [
+        0.0,
+        0.0
+      ],
+      "corrected_gradient": [
+        0.0,
+        0.0
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        0.0
+      ],
+      "source_max_abs_error": 0.0,
+      "corrected_max_abs_error": 0.0,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-05-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -1.193549604098133,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.0,
+        0.2218070977999531
+      ],
+      "source_gradient": [
+        0.0,
+        0.2218070977791825
+      ],
+      "corrected_gradient": [
+        0.0,
+        0.22180709777918253
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 2.077060745619974e-11,
+      "corrected_max_abs_error": 2.0770579700624126e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-05-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.5967748020490665,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        -0.08187110828172806,
+        0.11090354889997656
+      ],
+      "source_gradient": [
+        0.06812889172512875,
+        0.11090354888959127
+      ],
+      "corrected_gradient": [
+        -0.08187110827487128,
+        0.11090354888959128
+      ],
+      "valid_mass_gradient": [
+        -0.15000000000000002,
+        1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 0.15000000000685682,
+      "corrected_max_abs_error": 1.0385275972524255e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-06-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -1.0008048470763757,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.2218070977999531,
+        -0.2218070977999531
+      ],
+      "source_gradient": [
+        0.22180709777918256,
+        -0.2218070977791825
+      ],
+      "corrected_gradient": [
+        0.22180709777918256,
+        -0.22180709777918248
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 2.077060745619974e-11,
+      "corrected_max_abs_error": 2.0770635211775357e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-06-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -0.4143787786769164,
+      "valid_mass": 0.6800000000000002,
+      "finite_gradient": [
+        0.14187927732667305,
+        -0.1418792772711619
+      ],
+      "source_gradient": [
+        0.04587927725934475,
+        -0.04587927725934473
+      ],
+      "corrected_gradient": [
+        0.14187927725934474,
+        -0.14187927725934477
+      ],
+      "valid_mass_gradient": [
+        0.09599999999999997,
+        -0.09600000000000003
+      ],
+      "source_max_abs_error": 0.0960000000673283,
+      "corrected_max_abs_error": 6.732830959421676e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-07-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -1.1935496040981333,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.2218070977999531,
+        0.0
+      ],
+      "source_gradient": [
+        0.2218070977791825,
+        0.0
+      ],
+      "corrected_gradient": [
+        0.22180709777918253,
+        0.0
+      ],
+      "valid_mass_gradient": [
+        2.7755575615628914e-17,
+        0.0
+      ],
+      "source_max_abs_error": 2.077060745619974e-11,
+      "corrected_max_abs_error": 2.0770579700624126e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-07-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -0.5967748020490665,
+      "valid_mass": 0.5,
+      "finite_gradient": [
+        0.11090354889997656,
+        -0.08187110828172806
+      ],
+      "source_gradient": [
+        0.11090354888959127,
+        0.06812889172512875
+      ],
+      "corrected_gradient": [
+        0.11090354888959128,
+        -0.08187110827487128
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        -0.15000000000000002
+      ],
+      "source_max_abs_error": 0.15000000000685682,
+      "corrected_max_abs_error": 1.0385275972524255e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-08-all",
+      "model": "bits",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -1.0008048470763755,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.2218070977999531,
+        0.2218070977999531
+      ],
+      "source_gradient": [
+        0.22180709777918256,
+        0.22180709777918262
+      ],
+      "corrected_gradient": [
+        0.22180709777918253,
+        0.22180709777918264
+      ],
+      "valid_mass_gradient": [
+        -2.7755575615628914e-17,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 2.077055194504851e-11,
+      "corrected_max_abs_error": 2.0770579700624126e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "bits-08-partial",
+      "model": "bits",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.5864260683994592,
+      "valid_mass": 0.31999999999999995,
+      "finite_gradient": [
+        0.07992782047328006,
+        0.07992782047328006
+      ],
+      "source_gradient": [
+        0.1759278205198378,
+        0.17592782051983782
+      ],
+      "corrected_gradient": [
+        0.07992782051983781,
+        0.07992782051983785
+      ],
+      "valid_mass_gradient": [
+        -0.09599999999999999,
+        -0.09599999999999997
+      ],
+      "source_max_abs_error": 0.09600000004655776,
+      "corrected_max_abs_error": 4.655778540474387e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-00-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.6926337675027726,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.08031741494107791,
+        -0.18655361466723974,
+        -0.18336082896475148
+      ],
+      "source_gradient": [
+        -0.08031741489952968,
+        -0.1865536147055144,
+        -0.18336082898626566
+      ],
+      "corrected_gradient": [
+        -0.08031741489952965,
+        -0.18655361470551438,
+        -0.18336082898626566
+      ],
+      "valid_mass_gradient": [
+        2.0816681711721685e-17,
+        2.0816681711721685e-17,
+        0.0
+      ],
+      "source_max_abs_error": 4.1548237073030236e-11,
+      "corrected_max_abs_error": 4.154826482860585e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-00-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.2606015649781153,
+      "valid_mass": 0.7680000000000001,
+      "finite_gradient": [
+        -0.08031741491332234,
+        -0.06152222264965701,
+        -0.1014796870146828
+      ],
+      "source_gradient": [
+        -0.08031741489952968,
+        -0.010322222644974954,
+        0.05212031299562306
+      ],
+      "corrected_gradient": [
+        -0.08031741489952965,
+        -0.06152222264497495,
+        -0.10147968700437696
+      ],
+      "valid_mass_gradient": [
+        2.0816681711721685e-17,
+        -0.051199999999999996,
+        -0.15360000000000001
+      ],
+      "source_max_abs_error": 0.15360000001030585,
+      "corrected_max_abs_error": 1.3792689212976939e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-01-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.8132917705378108,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.050198384282662545,
+        -0.11659600918090263,
+        0.06007229502724698
+      ],
+      "source_gradient": [
+        -0.05019838431220603,
+        -0.11659600919094648,
+        0.060072294988932726
+      ],
+      "corrected_gradient": [
+        -0.05019838431220602,
+        -0.11659600919094648,
+        0.06007229498893267
+      ],
+      "valid_mass_gradient": [
+        1.214306433183765e-17,
+        0.0,
+        -5.551115123125783e-17
+      ],
+      "source_max_abs_error": 3.831425454681181e-11,
+      "corrected_max_abs_error": 3.831431005796304e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-01-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.3884777201492752,
+      "valid_mass": 0.48,
+      "finite_gradient": [
+        -0.050198384282662545,
+        -0.023411273003537403,
+        -0.04576113993293163
+      ],
+      "source_gradient": [
+        -0.05019838431220603,
+        0.008588726982754202,
+        0.19423886007463756
+      ],
+      "corrected_gradient": [
+        -0.05019838431220602,
+        -0.0234112730172458,
+        -0.04576113992536249
+      ],
+      "valid_mass_gradient": [
+        1.214306433183765e-17,
+        -0.032,
+        -0.24000000000000005
+      ],
+      "source_max_abs_error": 0.2400000000075692,
+      "corrected_max_abs_error": 2.954347183559136e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": true,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-02-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.548460259529334,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.02007935373526948,
+        -0.04663840363905436,
+        0.26025336663515475
+      ],
+      "source_gradient": [
+        -0.020079353724882412,
+        -0.046638403676378615,
+        0.2602533665720995
+      ],
+      "corrected_gradient": [
+        -0.020079353724882405,
+        -0.04663840367637861,
+        0.2602533665720995
+      ],
+      "valid_mass_gradient": [
+        5.204170427930421e-18,
+        6.938893903907228e-18,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 6.305522770588823e-11,
+      "corrected_max_abs_error": 6.305522770588823e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-02-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.3313189085795478,
+      "valid_mass": 0.19199999999999998,
+      "finite_gradient": [
+        -0.02007935373526948,
+        0.002364012180455788,
+        0.11145512684995751
+      ],
+      "source_gradient": [
+        -0.020079353724882412,
+        0.015164012161090859,
+        0.26505512686363836
+      ],
+      "corrected_gradient": [
+        -0.020079353724882405,
+        0.00236401216109086,
+        0.11145512686363837
+      ],
+      "valid_mass_gradient": [
+        5.204170427930421e-18,
+        -0.012799999999999999,
+        -0.1536
+      ],
+      "source_max_abs_error": 0.15360000001368085,
+      "corrected_max_abs_error": 1.936492806386969e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-03-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -1.0251926121940658,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.09523302413327883,
+        -0.21306247655061838,
+        -0.11684905998343709
+      ],
+      "source_gradient": [
+        -0.09523302398531458,
+        -0.2130624764874439,
+        -0.116849060048007
+      ],
+      "corrected_gradient": [
+        -0.09523302398531457,
+        -0.2130624764874439,
+        -0.116849060048007
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        0.0,
+        0.0
+      ],
+      "source_max_abs_error": 1.4796425196195173e-10,
+      "corrected_max_abs_error": 1.4796426583973954e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-03-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -0.3814174472204256,
+      "valid_mass": 0.6000000000000001,
+      "finite_gradient": [
+        -0.0952330240500121,
+        -0.09117489402354906,
+        -0.04371651055046222
+      ],
+      "source_gradient": [
+        -0.09523302398531458,
+        0.10882510599937621,
+        0.0762834894440851
+      ],
+      "corrected_gradient": [
+        -0.09523302398531457,
+        -0.0911748940006238,
+        -0.043716510555914925
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        -0.2,
+        -0.12000000000000002
+      ],
+      "source_max_abs_error": 0.20000000002292528,
+      "corrected_max_abs_error": 6.46975389928528e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": true,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-04-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -1.0211410484698689,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.05952064008329927,
+        -0.13316404789964764,
+        0.16399693392177284
+      ],
+      "source_gradient": [
+        -0.05952063999082162,
+        -0.13316404780465246,
+        0.16399693395496184
+      ],
+      "corrected_gradient": [
+        -0.05952063999082162,
+        -0.13316404780465246,
+        0.16399693395496182
+      ],
+      "valid_mass_gradient": [
+        3.469446951953614e-18,
+        0.0,
+        -2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 9.499517839017813e-11,
+      "corrected_max_abs_error": 9.499517839017813e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-04-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -0.41463726547991686,
+      "valid_mass": 0.375,
+      "finite_gradient": [
+        -0.059520640055543694,
+        0.0017661449247530214,
+        0.01981863273492479
+      ],
+      "source_gradient": [
+        -0.05952063999082162,
+        0.1267661449053271,
+        0.2073186327399584
+      ],
+      "corrected_gradient": [
+        -0.05952063999082162,
+        0.0017661449053270606,
+        0.019818632739958375
+      ],
+      "valid_mass_gradient": [
+        3.469446951953614e-18,
+        -0.12500000000000003,
+        -0.18750000000000003
+      ],
+      "source_max_abs_error": 0.1875000000050336,
+      "corrected_max_abs_error": 6.472207492169701e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-05-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6315999707021573,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.02380825608883086,
+        -0.053265619026632294,
+        0.326765135560958
+      ],
+      "source_gradient": [
+        -0.023808255996328645,
+        -0.053265619121860924,
+        0.3267651355103581
+      ],
+      "corrected_gradient": [
+        -0.02380825599632864,
+        -0.05326561912186094,
+        0.3267651355103581
+      ],
+      "valid_mass_gradient": [
+        2.6020852139652106e-18,
+        -1.3877787807814457e-17,
+        1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 9.522863053668118e-11,
+      "corrected_max_abs_error": 9.522864441446899e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-05-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.30329851597309,
+      "valid_mass": 0.14999999999999997,
+      "finite_gradient": [
+        -0.023808256061075284,
+        0.04652099458435366,
+        0.12263881279950262
+      ],
+      "source_gradient": [
+        -0.023808255996328645,
+        0.09652099455583858,
+        0.242638812778472
+      ],
+      "corrected_gradient": [
+        -0.02380825599632864,
+        0.046520994555838587,
+        0.12263881277847198
+      ],
+      "valid_mass_gradient": [
+        2.6020852139652106e-18,
+        -0.049999999999999996,
+        -0.12000000000000001
+      ],
+      "source_max_abs_error": 0.11999999997896937,
+      "corrected_max_abs_error": 6.47466420755638e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-06-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -1.0675289757330075,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.05452983120601829,
+        0.14580289009469283,
+        -0.10838178732264225
+      ],
+      "source_gradient": [
+        -0.05452983108856657,
+        0.14580288994742494,
+        -0.1083817873402186
+      ],
+      "corrected_gradient": [
+        -0.05452983108856657,
+        0.14580288994742485,
+        -0.10838178734021864
+      ],
+      "valid_mass_gradient": [
+        3.469446951953614e-18,
+        -8.326672684688674e-17,
+        -3.469446951953614e-17
+      ],
+      "source_max_abs_error": 1.4726789232533122e-10,
+      "corrected_max_abs_error": 1.4726797559205806e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-06-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -0.4028928984275613,
+      "valid_mass": 0.2879999999999999,
+      "finite_gradient": [
+        -0.05452983120601829,
+        0.07810228788707185,
+        0.02297857970567918
+      ],
+      "source_gradient": [
+        -0.05452983108856657,
+        0.28290228787487537,
+        0.08057857968551228
+      ],
+      "corrected_gradient": [
+        -0.05452983108856657,
+        0.07810228787487528,
+        0.022978579685512264
+      ],
+      "valid_mass_gradient": [
+        3.469446951953614e-18,
+        -0.2048000000000001,
+        -0.05760000000000002
+      ],
+      "source_max_abs_error": 0.20479999998780352,
+      "corrected_max_abs_error": 1.174517150204224e-10,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-07-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -1.0476012756817075,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.03408114457315037,
+        0.0911268063230608,
+        0.17722704759304264
+      ],
+      "source_gradient": [
+        -0.03408114443035411,
+        0.09112680621714067,
+        0.17722704756088117
+      ],
+      "corrected_gradient": [
+        -0.03408114443035411,
+        0.0911268062171406,
+        0.17722704756088117
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -6.938893903907228e-17,
+        0.0
+      ],
+      "source_max_abs_error": 1.4279626092683628e-10,
+      "corrected_max_abs_error": 1.4279626092683628e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-07-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -0.3364087147814582,
+      "valid_mass": 0.17999999999999994,
+      "finite_gradient": [
+        -0.03408114451763922,
+        0.10897439448043222,
+        0.07820435740657494
+      ],
+      "source_gradient": [
+        -0.03408114443035411,
+        0.23697439446525131,
+        0.16820435739072911
+      ],
+      "corrected_gradient": [
+        -0.03408114443035411,
+        0.10897439446525126,
+        0.07820435739072912
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -0.12800000000000006,
+        -0.09
+      ],
+      "source_max_abs_error": 0.1279999999848191,
+      "corrected_max_abs_error": 8.728510969557846e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-08-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6421840615868927,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.013632457773748996,
+        0.03645072249591763,
+        0.33523240827726397
+      ],
+      "source_gradient": [
+        -0.013632457772141636,
+        0.036450722486856255,
+        0.3352324082181465
+      ],
+      "corrected_gradient": [
+        -0.013632457772141636,
+        0.03645072248685623,
+        0.3352324082181465
+      ],
+      "valid_mass_gradient": [
+        8.673617379884035e-19,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      "source_max_abs_error": 5.911748868214772e-11,
+      "corrected_max_abs_error": 5.911748868214772e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-08-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.2,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.2005364186075224,
+      "valid_mass": 0.07199999999999997,
+      "finite_gradient": [
+        -0.013632457787626784,
+        0.09050384328079808,
+        0.10282913490144985
+      ],
+      "source_gradient": [
+        -0.013632457772141636,
+        0.14170384325805727,
+        0.16042913488601798
+      ],
+      "corrected_gradient": [
+        -0.013632457772141636,
+        0.09050384325805724,
+        0.10282913488601798
+      ],
+      "valid_mass_gradient": [
+        8.673617379884035e-19,
+        -0.051200000000000016,
+        -0.0576
+      ],
+      "source_max_abs_error": 0.057599999984568134,
+      "corrected_max_abs_error": 2.274083699127516e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-09-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.9241172255704697,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.24907649914807095,
+        -0.20569484865395893,
+        -0.13706413737324397
+      ],
+      "source_gradient": [
+        -0.24907649907908025,
+        -0.20569484862725534,
+        -0.1370641373727262
+      ],
+      "corrected_gradient": [
+        -0.24907649907908028,
+        -0.20569484862725534,
+        -0.13706413737272624
+      ],
+      "valid_mass_gradient": [
+        -2.7755575615628914e-17,
+        0.0,
+        -2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 6.899070204013924e-11,
+      "corrected_max_abs_error": 6.899067428456362e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-09-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.4920850230458125,
+      "valid_mass": 0.768,
+      "finite_gradient": [
+        -0.24907649914807095,
+        -0.08066345655310947,
+        -0.055182995367664134
+      ],
+      "source_gradient": [
+        -0.24907649907908025,
+        -0.0294634565667159,
+        0.0984170046091625
+      ],
+      "corrected_gradient": [
+        -0.24907649907908028,
+        -0.0806634565667159,
+        -0.05518299539083754
+      ],
+      "valid_mass_gradient": [
+        -2.7755575615628914e-17,
+        -0.05120000000000001,
+        -0.15360000000000004
+      ],
+      "source_max_abs_error": 0.15359999997682663,
+      "corrected_max_abs_error": 6.899067428456362e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-10-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.9579689318301214,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.1556728119189721,
+        -0.12855928038790765,
+        0.13241087565285525
+      ],
+      "source_gradient": [
+        -0.15567281192442506,
+        -0.12855928039203454,
+        0.13241087563508808
+      ],
+      "corrected_gradient": [
+        -0.15567281192442506,
+        -0.12855928039203454,
+        0.13241087563508805
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        0.0,
+        -2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 1.7767176618832536e-11,
+      "corrected_max_abs_error": 1.7767204374408152e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-10-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.5331548814415858,
+      "valid_mass": 0.48,
+      "finite_gradient": [
+        -0.15567281197448324,
+        -0.035374544238298,
+        0.026577440692676646
+      ],
+      "source_gradient": [
+        -0.15567281192442506,
+        -0.003374544218333872,
+        0.2665774407207929
+      ],
+      "corrected_gradient": [
+        -0.15567281192442506,
+        -0.03537454421833387,
+        0.026577440720792905
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -0.032,
+        -0.24000000000000002
+      ],
+      "source_max_abs_error": 0.24000000002811628,
+      "corrected_max_abs_error": 5.005817982350891e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-11-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6063311240462583,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.062269124800895526,
+        -0.05142371217736752,
+        0.3065500582821734
+      ],
+      "source_gradient": [
+        -0.062269124769770014,
+        -0.05142371215681385,
+        0.30655005818563896
+      ],
+      "corrected_gradient": [
+        -0.06226912476977002,
+        -0.05142371215681385,
+        0.30655005818563896
+      ],
+      "valid_mass_gradient": [
+        -6.938893903907228e-18,
+        3.469446951953614e-18,
+        0.0
+      ],
+      "source_max_abs_error": 9.653444710266967e-11,
+      "corrected_max_abs_error": 9.653444710266967e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-11-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.3891897730964721,
+      "valid_mass": 0.19199999999999995,
+      "finite_gradient": [
+        -0.062269124800895526,
+        -0.002421296357857372,
+        0.15775181855248732
+      ],
+      "source_gradient": [
+        -0.062269124769770014,
+        0.010378703680655639,
+        0.31135181847717774
+      ],
+      "corrected_gradient": [
+        -0.06226912476977002,
+        -0.0024212963193443633,
+        0.15775181847717773
+      ],
+      "valid_mass_gradient": [
+        -6.938893903907228e-18,
+        -0.012800000000000002,
+        -0.15360000000000001
+      ],
+      "source_max_abs_error": 0.15359999992469042,
+      "corrected_max_abs_error": 7.530959189594455e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-12-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -1.2398170783394418,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.1832921336930582,
+        -0.15986537138523715,
+        -0.07392416678797531
+      ],
+      "source_gradient": [
+        -0.1832921335991784,
+        -0.15986537141805524,
+        -0.07392416681893176
+      ],
+      "corrected_gradient": [
+        -0.18329213359917837,
+        -0.15986537141805526,
+        -0.07392416681893176
+      ],
+      "valid_mass_gradient": [
+        2.7755575615628914e-17,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      "source_max_abs_error": 9.387979282848846e-11,
+      "corrected_max_abs_error": 9.387982058406408e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-12-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -0.5960419133658016,
+      "valid_mass": 0.6000000000000001,
+      "finite_gradient": [
+        -0.18329213363754704,
+        -0.03797778885816783,
+        -0.0007916173272448646
+      ],
+      "source_gradient": [
+        -0.1832921335991784,
+        0.16202221106876488,
+        0.11920838267316036
+      ],
+      "corrected_gradient": [
+        -0.18329213359917837,
+        -0.03797778893123516,
+        -0.0007916173268396609
+      ],
+      "valid_mass_gradient": [
+        2.7755575615628914e-17,
+        -0.20000000000000004,
+        -0.12000000000000002
+      ],
+      "source_max_abs_error": 0.1999999999269327,
+      "corrected_max_abs_error": 7.306732996426035e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-13-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -1.155281339810729,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.11455758341938349,
+        -0.0999158570325065,
+        0.23106707980335983
+      ],
+      "source_gradient": [
+        -0.11455758349948646,
+        -0.09991585713628454,
+        0.23106707962539186
+      ],
+      "corrected_gradient": [
+        -0.11455758349948647,
+        -0.09991585713628454,
+        0.23106707962539183
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        0.0,
+        -2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 1.7796797369129536e-10,
+      "corrected_max_abs_error": 1.7796800144687097e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-13-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -0.5487775568207769,
+      "valid_mass": 0.375,
+      "finite_gradient": [
+        -0.1145575835304058,
+        0.03501433559760514,
+        0.08688877844997833
+      ],
+      "source_gradient": [
+        -0.11455758349948646,
+        0.160014335573695,
+        0.27438877841038845
+      ],
+      "corrected_gradient": [
+        -0.11455758349948647,
+        0.03501433557369496,
+        0.08688877841038842
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -0.12500000000000003,
+        -0.18750000000000003
+      ],
+      "source_max_abs_error": 0.1874999999604101,
+      "corrected_max_abs_error": 3.958991467989392e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-14-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6852560872385013,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.045823033367753396,
+        -0.03996634279079814,
+        0.36969002886744207
+      ],
+      "source_gradient": [
+        -0.0458230333997946,
+        -0.039966342854513726,
+        0.36969002873943335
+      ],
+      "corrected_gradient": [
+        -0.0458230333997946,
+        -0.03996634285451375,
+        0.36969002873943335
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -2.7755575615628914e-17,
+        0.0
+      ],
+      "source_max_abs_error": 1.2800871473928055e-10,
+      "corrected_max_abs_error": 1.2800871473928055e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-14-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.356954632509434,
+      "valid_mass": 0.14999999999999997,
+      "finite_gradient": [
+        -0.045823033367753396,
+        0.05982027084794339,
+        0.16556370607823112
+      ],
+      "source_gradient": [
+        -0.0458230333997946,
+        0.10982027082318575,
+        0.28556370600754727
+      ],
+      "corrected_gradient": [
+        -0.0458230333997946,
+        0.059820270823185744,
+        0.16556370600754725
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -0.05000000000000001,
+        -0.12000000000000002
+      ],
+      "source_max_abs_error": 0.11999999992931615,
+      "corrected_max_abs_error": 7.068387541941945e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-15-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -1.1781580059029115,
+      "valid_mass": 1.0000000000000002,
+      "finite_gradient": [
+        -0.08248553962086902,
+        0.22160229729006886,
+        -0.08625598135747481
+      ],
+      "source_gradient": [
+        -0.08248553950951797,
+        0.22160229721823604,
+        -0.0862559813062378
+      ],
+      "corrected_gradient": [
+        -0.08248553950951798,
+        0.22160229721823602,
+        -0.08625598130623782
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -2.7755575615628914e-17,
+        -3.469446951953614e-17
+      ],
+      "source_max_abs_error": 1.1135105337789497e-10,
+      "corrected_max_abs_error": 1.1135103950010716e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-15-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -0.5135219285974654,
+      "valid_mass": 0.2879999999999999,
+      "finite_gradient": [
+        -0.08248553956535787,
+        0.1539016951657146,
+        0.045104385726357776
+      ],
+      "source_gradient": [
+        -0.08248553950951797,
+        0.3587016951456865,
+        0.10270438571949309
+      ],
+      "corrected_gradient": [
+        -0.08248553950951798,
+        0.15390169514568647,
+        0.04510438571949307
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -0.20480000000000004,
+        -0.05760000000000001
+      ],
+      "source_max_abs_error": 0.2047999999799719,
+      "corrected_max_abs_error": 5.5839888268849336e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-16-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -1.1167444195378975,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.051553462276920925,
+        0.13850143576465967,
+        0.21179861942055567
+      ],
+      "source_gradient": [
+        -0.05155346219344879,
+        0.13850143576139748,
+        0.21179861948897616
+      ],
+      "corrected_gradient": [
+        -0.05155346219344879,
+        0.13850143576139745,
+        0.21179861948897616
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -1.3877787807814457e-17,
+        1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 8.34721319842302e-11,
+      "corrected_max_abs_error": 8.34721319842302e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-16-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -0.4055518586376482,
+      "valid_mass": 0.17999999999999994,
+      "finite_gradient": [
+        -0.051553462221409774,
+        0.15634902400529782,
+        0.11277592934511027
+      ],
+      "source_gradient": [
+        -0.05155346219344879,
+        0.2843490240095081,
+        0.2027759293188241
+      ],
+      "corrected_gradient": [
+        -0.05155346219344879,
+        0.15634902400950812,
+        0.11277592931882412
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -0.128,
+        -0.08999999999999998
+      ],
+      "source_max_abs_error": 0.1280000000042103,
+      "corrected_max_abs_error": 2.7960980752972375e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-17-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6698413191293686,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.02062138493297283,
+        0.05540057429476164,
+        0.3573582143534537
+      ],
+      "source_gradient": [
+        -0.02062138487737953,
+        0.05540057430455898,
+        0.3573582142521273
+      ],
+      "corrected_gradient": [
+        -0.020621384877379533,
+        0.055400574304558976,
+        0.3573582142521273
+      ],
+      "valid_mass_gradient": [
+        -3.469446951953614e-18,
+        -6.938893903907228e-18,
+        6.938893903907228e-18
+      ],
+      "source_max_abs_error": 1.0132639172155677e-10,
+      "corrected_max_abs_error": 1.0132639172155677e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-17-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.5,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.22819367614999836,
+      "valid_mass": 0.07199999999999995,
+      "finite_gradient": [
+        -0.020621384891339467,
+        0.10945369509351988,
+        0.12495494094988402
+      ],
+      "source_gradient": [
+        -0.02062138487737953,
+        0.16065369507575997,
+        0.1825549409199988
+      ],
+      "corrected_gradient": [
+        -0.020621384877379533,
+        0.10945369507575997,
+        0.12495494091999881
+      ],
+      "valid_mass_gradient": [
+        -3.469446951953614e-18,
+        -0.051199999999999996,
+        -0.05759999999999999
+      ],
+      "source_max_abs_error": 0.05759999997011478,
+      "corrected_max_abs_error": 2.988520542146489e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-18-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -1.1668106427939466,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.0126950953083238,
+        -0.1293857855300118,
+        -0.08852545385629185
+      ],
+      "source_gradient": [
+        -0.012695095301682335,
+        -0.1293857855129078,
+        -0.0885254539280308
+      ],
+      "corrected_gradient": [
+        -0.01269509530168239,
+        -0.1293857855129078,
+        -0.08852545392803084
+      ],
+      "valid_mass_gradient": [
+        -5.551115123125783e-17,
+        0.0,
+        -4.163336342344337e-17
+      ],
+      "source_max_abs_error": 7.173894811529635e-11,
+      "corrected_max_abs_error": 7.173898974865978e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-18-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.2
+      ],
+      "negative_spec_entropy": -0.7347784402692894,
+      "valid_mass": 0.768,
+      "finite_gradient": [
+        -0.0126950953083238,
+        -0.004354393401406753,
+        -0.0066443119339787415
+      ],
+      "source_gradient": [
+        -0.012695095301682335,
+        0.04684560654763163,
+        0.14695568805385792
+      ],
+      "corrected_gradient": [
+        -0.01269509530168239,
+        -0.004354393452368377,
+        -0.006644311946142151
+      ],
+      "valid_mass_gradient": [
+        -5.551115123125783e-17,
+        -0.05120000000000001,
+        -0.15360000000000007
+      ],
+      "source_max_abs_error": 0.15359999998783666,
+      "corrected_max_abs_error": 5.096162380979763e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": true,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-19-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -1.1096523175947945,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.00793443466484689,
+        -0.080866115914624,
+        0.20825256863421515
+      ],
+      "source_gradient": [
+        -0.007934434563551418,
+        -0.08086611594556736,
+        0.20825256851742466
+      ],
+      "corrected_gradient": [
+        -0.007934434563551446,
+        -0.08086611594556736,
+        0.2082525685174246
+      ],
+      "valid_mass_gradient": [
+        -2.7755575615628914e-17,
+        -6.938893903907228e-18,
+        -5.551115123125783e-17
+      ],
+      "source_max_abs_error": 1.1679049394253127e-10,
+      "corrected_max_abs_error": 1.167905494536825e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-19-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.5
+      ],
+      "negative_spec_entropy": -0.684838267206259,
+      "valid_mass": 0.48,
+      "finite_gradient": [
+        -0.00793443466484689,
+        0.012318620234985644,
+        0.1024191336185254
+      ],
+      "source_gradient": [
+        -0.007934434563551418,
+        0.04431862022813332,
+        0.3424191336031295
+      ],
+      "corrected_gradient": [
+        -0.007934434563551446,
+        0.012318620228133313,
+        0.10241913360312943
+      ],
+      "valid_mass_gradient": [
+        -2.7755575615628914e-17,
+        -0.03200000000000001,
+        -0.24000000000000005
+      ],
+      "source_max_abs_error": 0.23999999998460408,
+      "corrected_max_abs_error": 1.0129544425474535e-10,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-20-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6670044783521276,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        -0.0031737738548365257,
+        -0.03234644641025852,
+        0.3550887417436144
+      ],
+      "source_gradient": [
+        -0.0031737738254205283,
+        -0.032346446378226965,
+        0.3550887416303343
+      ],
+      "corrected_gradient": [
+        -0.00317377382542057,
+        -0.032346446378226965,
+        0.3550887416303343
+      ],
+      "valid_mass_gradient": [
+        -4.163336342344337e-17,
+        0.0,
+        -1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 1.1328005200539337e-10,
+      "corrected_max_abs_error": 1.1328005200539337e-10,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-20-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.2,
+        0.8
+      ],
+      "negative_spec_entropy": -0.44986312740234136,
+      "valid_mass": 0.19199999999999995,
+      "finite_gradient": [
+        -0.0031737738825921014,
+        0.0166559694370072,
+        0.20629050195841714
+      ],
+      "source_gradient": [
+        -0.0031737738254205283,
+        0.02945596945924252,
+        0.3598905019218731
+      ],
+      "corrected_gradient": [
+        -0.00317377382542057,
+        0.01665596945924252,
+        0.2062905019218731
+      ],
+      "valid_mass_gradient": [
+        -4.163336342344337e-17,
+        -0.012800000000000004,
+        -0.15360000000000001
+      ],
+      "source_max_abs_error": 0.15359999996345597,
+      "corrected_max_abs_error": 5.717153139794817e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-21-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -1.3613529141348923,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.04268250974881482,
+        -0.07488722331139286,
+        -0.04961699962002797
+      ],
+      "source_gradient": [
+        0.04268250970906068,
+        -0.0748872232667778,
+        -0.04961699965984166
+      ],
+      "corrected_gradient": [
+        0.04268250970906068,
+        -0.07488722326677778,
+        -0.04961699965984166
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        1.3877787807814457e-17,
+        0.0
+      ],
+      "source_max_abs_error": 4.461506164510354e-11,
+      "corrected_max_abs_error": 4.4615075522891345e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-21-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.2
+      ],
+      "negative_spec_entropy": -0.717577749161252,
+      "valid_mass": 0.6000000000000001,
+      "finite_gradient": [
+        0.04268250974881482,
+        0.04700035916016532,
+        0.023515549840702477
+      ],
+      "source_gradient": [
+        0.04268250970906068,
+        0.24700035922004226,
+        0.14351554983225046
+      ],
+      "corrected_gradient": [
+        0.04268250970906068,
+        0.047000359220042254,
+        0.023515549832250432
+      ],
+      "valid_mass_gradient": [
+        0.0,
+        -0.2,
+        -0.12000000000000002
+      ],
+      "source_max_abs_error": 0.20000000005987695,
+      "corrected_max_abs_error": 5.987693674214256e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-22-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -1.2312412371828856,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.02667656862076484,
+        -0.04680451459737611,
+        0.2690470283228663
+      ],
+      "source_gradient": [
+        0.02667656856816286,
+        -0.04680451454173615,
+        0.26904702831147015
+      ],
+      "corrected_gradient": [
+        0.026676568568162848,
+        -0.046804514541736134,
+        0.26904702831147015
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        1.3877787807814457e-17,
+        -1.3877787807814457e-17
+      ],
+      "source_max_abs_error": 5.563996485768996e-11,
+      "corrected_max_abs_error": 5.563997873547777e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-22-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.5
+      ],
+      "negative_spec_entropy": -0.6247374541929334,
+      "valid_mass": 0.375,
+      "finite_gradient": [
+        0.02667656856525369,
+        0.08812567819926898,
+        0.12486872713601826
+      ],
+      "source_gradient": [
+        0.02667656856816286,
+        0.21312567816824338,
+        0.3123687270964667
+      ],
+      "corrected_gradient": [
+        0.026676568568162848,
+        0.08812567816824338,
+        0.12486872709646668
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -0.125,
+        -0.1875
+      ],
+      "source_max_abs_error": 0.18749999996044842,
+      "corrected_max_abs_error": 3.955158422996874e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-23-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.7156400461873639,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.010670627437203706,
+        -0.018721805772337063,
+        0.3939971959243671
+      ],
+      "source_gradient": [
+        0.010670627427265114,
+        -0.018721805816694415,
+        0.39399719589852344
+      ],
+      "corrected_gradient": [
+        0.010670627427265128,
+        -0.018721805816694418,
+        0.39399719589852344
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        -3.469446951953614e-18,
+        2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 4.435735112551242e-11,
+      "corrected_max_abs_error": 4.4357354594959375e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-23-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.5,
+        0.8
+      ],
+      "negative_spec_entropy": -0.3873385914582965,
+      "valid_mass": 0.14999999999999997,
+      "finite_gradient": [
+        0.010670627437203706,
+        0.08106480789416004,
+        0.18987087316291174
+      ],
+      "source_gradient": [
+        0.010670627427265114,
+        0.13106480786100508,
+        0.3098708731666373
+      ],
+      "corrected_gradient": [
+        0.010670627427265128,
+        0.08106480786100509,
+        0.1898708731666373
+      ],
+      "valid_mass_gradient": [
+        1.3877787807814457e-17,
+        -0.04999999999999999,
+        -0.12
+      ],
+      "source_max_abs_error": 0.12000000000372557,
+      "corrected_max_abs_error": 3.315495100686405e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-24-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -1.2151578597204309,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.03541440385390615,
+        0.2574357244045089,
+        -0.07885601049917312
+      ],
+      "source_gradient": [
+        0.03541440385204905,
+        0.2574357243058534,
+        -0.07885601054273393
+      ],
+      "corrected_gradient": [
+        0.035414403852049,
+        0.2574357243058533,
+        -0.07885601054273396
+      ],
+      "valid_mass_gradient": [
+        -5.551115123125783e-17,
+        -6.938893903907228e-17,
+        -2.7755575615628914e-17
+      ],
+      "source_max_abs_error": 9.865552819121604e-11,
+      "corrected_max_abs_error": 9.865558370236727e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-24-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.2
+      ],
+      "negative_spec_entropy": -0.5505217824149846,
+      "valid_mass": 0.2879999999999999,
+      "finite_gradient": [
+        0.03541440385390615,
+        0.18973512228015466,
+        0.05250435658465946
+      ],
+      "source_gradient": [
+        0.03541440385204905,
+        0.39453512223330384,
+        0.11010435648299695
+      ],
+      "corrected_gradient": [
+        0.035414403852049,
+        0.18973512223330374,
+        0.052504356482996936
+      ],
+      "valid_mass_gradient": [
+        -5.551115123125783e-17,
+        -0.2048000000000001,
+        -0.05760000000000001
+      ],
+      "source_max_abs_error": 0.20479999995314918,
+      "corrected_max_abs_error": 1.0166252562004985e-10,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-25-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -1.139869328173847,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.022134002408691344,
+        0.16089732768342913,
+        0.22336107385889648
+      ],
+      "source_gradient": [
+        0.022134002407530745,
+        0.1608973276911584,
+        0.22336107380695092
+      ],
+      "corrected_gradient": [
+        0.02213400240753071,
+        0.16089732769115833,
+        0.22336107380695092
+      ],
+      "valid_mass_gradient": [
+        -3.469446951953614e-17,
+        -5.551115123125783e-17,
+        6.938893903907228e-18
+      ],
+      "source_max_abs_error": 5.1945558965371674e-11,
+      "corrected_max_abs_error": 5.1945558965371674e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-25-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.5
+      ],
+      "negative_spec_entropy": -0.4286767672735977,
+      "valid_mass": 0.17999999999999994,
+      "finite_gradient": [
+        0.022134002408691344,
+        0.17874491592406727,
+        0.1243383836446732
+      ],
+      "source_gradient": [
+        0.022134002407530745,
+        0.306744915939269,
+        0.21433838363679888
+      ],
+      "corrected_gradient": [
+        0.02213400240753071,
+        0.17874491593926897,
+        0.12433838363679889
+      ],
+      "valid_mass_gradient": [
+        -3.469446951953614e-17,
+        -0.12800000000000003,
+        -0.09
+      ],
+      "source_max_abs_error": 0.12800000001520173,
+      "corrected_max_abs_error": 1.520170100910434e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-26-all",
+      "model": "tree-depth",
+      "partial": false,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.6790912825837485,
+      "valid_mass": 1.0,
+      "finite_gradient": [
+        0.008853600963476538,
+        0.0643589311288828,
+        0.3647581851007331
+      ],
+      "source_gradient": [
+        0.008853600963012284,
+        0.06435893107646336,
+        0.3647581850156312
+      ],
+      "corrected_gradient": [
+        0.00885360096301227,
+        0.06435893107646333,
+        0.3647581850156312
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -2.42861286636753e-17,
+        3.469446951953614e-18
+      ],
+      "source_max_abs_error": 8.510192550659212e-11,
+      "corrected_max_abs_error": 8.510192550659212e-11,
+      "source_pass": true,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    },
+    {
+      "id": "tree-depth-26-partial",
+      "model": "tree-depth",
+      "partial": true,
+      "probabilities": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "negative_spec_entropy": -0.2374436396043782,
+      "valid_mass": 0.07199999999999995,
+      "finite_gradient": [
+        0.008853600963476538,
+        0.11841205187212989,
+        0.13235491172491898
+      ],
+      "source_gradient": [
+        0.008853600963012284,
+        0.16961205184766437,
+        0.18995491168350265
+      ],
+      "corrected_gradient": [
+        0.00885360096301227,
+        0.11841205184766436,
+        0.13235491168350266
+      ],
+      "valid_mass_gradient": [
+        -1.3877787807814457e-17,
+        -0.05120000000000001,
+        -0.0576
+      ],
+      "source_max_abs_error": 0.05759999995858367,
+      "corrected_max_abs_error": 4.141631482212915e-11,
+      "source_pass": false,
+      "corrected_pass": true,
+      "source_opposite_direction": false,
+      "corrected_opposite_direction": false,
+      "missing_term_identity_pass": true
+    }
+  ]
+}
