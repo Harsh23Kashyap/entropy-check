@@ -1,0 +1,9 @@
+{
+  "julia_version": "1.11.9",
+  "runtime_source_commit": "fdc3ab864f4579918f2ef5a527e9c86b6866ab55",
+  "resolution": "Private copy of original Alea Project; Pkg.instantiate with original source overrides; not the paper artifact original lockfile",
+  "project_sha256": "452087ca36935572e2553935cfb10cceaab8d584165d9eb1435bb0f6ca37c6f8",
+  "manifest_sha256": "ac079bece04a52436e6d92b0b7dcc2fd74f17ac4c09135617df52899de2cb585",
+  "isolated_python_sympy": "1.14.0",
+  "official_runtime_sha256": "ed903d0d337036fc3a68414bfca5f73107af162678ef76b52e42e84e25f33bd7"
+}
