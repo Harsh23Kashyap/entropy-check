@@ -1,0 +1,17 @@
+# Tuning Random Generators reading notes
+
+Ryan Tjoa, Poorva Garg, Harrison Goldstein, Todd Millstein, Benjamin C. Pierce and Guy Van den Broeck. *Tuning Random Generators: Property-Based Testing as Probabilistic Programming*. OOPSLA2025, PACMPL9, Article304. DOI10.1145/3763082.
+
+The complete28-page author-hosted paper was read, including references: all1604 layout lines. That copy refers to appendices without including them. The earlier arXiv2508.14394v1 version contains35pages; its appendices A–E were read through EOF, lines1540–1819. Its main text is an earlier version and was not separately reread in full. Both PDFs and hashes remain private.
+
+The paper models bounded generators as discrete probabilistic programs, compiles them to binary decision diagrams, differentiates weighted model counting, and optimizes symbolic generator choices. Goals include matching target feature distributions, entropy, validity and unnormalized specification entropy. Constructor dependencies can be conditioned on depth and bounded call-stack information. REINFORCE avoids enumerating all generated values for entropy objectives. Parameters are bounded to[.1,.9] to regularize the reported experiments.
+
+The published bug-finding evaluation uses Etna BST/RBT/STLC workloads and a bespoke well-typed STLC generator. Those speedups are published results, not observations reproduced here. The paper explicitly discusses the cost of tuning, the limits to flat/statically bounded generators, sparse validity and alternatives to rejection sampling. The appendix reports training costs and validity rates.
+
+A potential numerical audit emerged from comparing the declared objective with the released estimator. For L(theta)=sum_valid p(x)log p(x), differentiating yields sum_valid (log p(x)+1) grad p(x). The+1 contribution vanishes when summing over a normalized full support, but need not vanish over a subset whose probability changes with parameters. The released SpecEntropy produce_loss body multiplies symbolic log probability by its current numeric log probability for accepted samples. This motivates a prospective check against exact enumeration and finite differences, with an all-valid control. It is a hypothesis about this declared objective and source component, not yet an empirical defect claim or a conclusion about the whole framework.
+
+Pinned implementation: Tractables/Alea.jl, loaded-dice branch, fdc3ab864f4579918f2ef5a527e9c86b6866ab55. Apache2.0 license. The branch describes itself as a known-relevant landing version, not the latest main branch or a guaranteed byte-identical paper artifact. Original tracked files remain unchanged. Selected reading includes README/Project/license, parameter-learning tutorial, BST demo, BST/RBT definitions, inference API and sampler, autodiff core and specification-entropy estimator. Remaining runtime/preflight work must pass before the audit.
+
+A locally isolated Julia1.11.9 runtime was obtained from julialang's official release metadata and verified against its SHA256. The project's own Julia depot and Python environment are private, with no shell/global credential changes. Dependency installation is setup, not an experimental result. No model/API calls, Etna bug-finding run, paper-speedup reproduction or outreach has occurred.
+
+Sources: https://web.cs.ucla.edu/~todd/research/oopsla25a.pdf ; https://arxiv.org/abs/2508.14394 ; https://github.com/Tractables/Alea.jl/tree/loaded-dice .

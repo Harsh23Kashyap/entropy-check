@@ -1,0 +1,752 @@
+[
+  {
+    "id": "coin-00-all",
+    "model": "coin",
+    "partial": false,
+    "probabilities": [
+      0.2
+    ]
+  },
+  {
+    "id": "coin-00-partial",
+    "model": "coin",
+    "partial": true,
+    "probabilities": [
+      0.2
+    ]
+  },
+  {
+    "id": "coin-01-all",
+    "model": "coin",
+    "partial": false,
+    "probabilities": [
+      0.5
+    ]
+  },
+  {
+    "id": "coin-01-partial",
+    "model": "coin",
+    "partial": true,
+    "probabilities": [
+      0.5
+    ]
+  },
+  {
+    "id": "coin-02-all",
+    "model": "coin",
+    "partial": false,
+    "probabilities": [
+      0.8
+    ]
+  },
+  {
+    "id": "coin-02-partial",
+    "model": "coin",
+    "partial": true,
+    "probabilities": [
+      0.8
+    ]
+  },
+  {
+    "id": "bits-00-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-00-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-01-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-01-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-02-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "bits-02-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "bits-03-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-03-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-04-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-04-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-05-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "bits-05-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "bits-06-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-06-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "bits-07-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-07-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "bits-08-all",
+    "model": "bits",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "bits-08-partial",
+    "model": "bits",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-00-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-00-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-01-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-01-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-02-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-02-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-03-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-03-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-04-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-04-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-05-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-05-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-06-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-06-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-07-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-07-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-08-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-08-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.2,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-09-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-09-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-10-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-10-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-11-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-11-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-12-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-12-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-13-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-13-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-14-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-14-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-15-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-15-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-16-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-16-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-17-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-17-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.5,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-18-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-18-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-19-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-19-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-20-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-20-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-21-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-21-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-22-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-22-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-23-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-23-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.5,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-24-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-24-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.2
+    ]
+  },
+  {
+    "id": "tree-depth-25-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-25-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.5
+    ]
+  },
+  {
+    "id": "tree-depth-26-all",
+    "model": "tree-depth",
+    "partial": false,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.8
+    ]
+  },
+  {
+    "id": "tree-depth-26-partial",
+    "model": "tree-depth",
+    "partial": true,
+    "probabilities": [
+      0.8,
+      0.8,
+      0.8
+    ]
+  }
+]

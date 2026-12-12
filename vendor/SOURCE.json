@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/Tractables/Alea.jl",
+  "commit": "fdc3ab864f4579918f2ef5a527e9c86b6866ab55",
+  "license": "Apache-2.0",
+  "components": {
+    "spec_entropy_method.jl": "pbt/experiments/benchmarks.jl: original complete produce_loss method",
+    "tree_demo_components.jl": "pbt/pbt_examples/demo_bst.jl: original type/depth/register_weight!/gen_bst definitions"
+  },
+  "hashes": {
+    "vendor/tree_demo_components.jl": "17d4319632ccf04e3ce24a12519c84e05a38f863d58244a65274aee755f2546f",
+    "vendor/spec_entropy_method.jl": "bbd5813064b7a545e8d60fbebe3edd7a72a5a5cd33c177e3bb90175ba2e5c7da"
+  }
+}
